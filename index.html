@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111936">
+  <title>Ôn tập học kì 1 | TMU</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <header class="hero">
+    <div class="topline"><span class="avatar">F</span><span><b>Góc ôn tập</b><small>Học tập • Luyện tập • Tiến bộ</small></span><button class="sound" id="soundBtn" aria-label="Bật tắt âm thanh">♫</button></div>
+    <div class="brand">TMU<br><strong>HK1</strong></div>
+    <h1>Ôn tập học kì 1</h1>
+    <p class="subtitle">T M U &nbsp; O N L I N E</p>
+    <section class="resume glass">
+      <div><small>✦ ĐANG ÔN TẬP DỞ GẦN ĐÂY</small><b id="resumeTitle">Chưa có bài đang làm</b><span id="resumeMeta">Chọn một môn học để bắt đầu nhé.</span></div>
+      <button id="resumeBtn" class="gold" disabled>Tiếp tục →</button>
+    </section>
+  </header>
+
+  <main>
+    <div class="section-heading"><span>✦</span> KHÔNG GIAN MÔN HỌC</div>
+    <section class="courses" id="courses"></section>
+
+    <section class="document-card glass" aria-labelledby="documentTitle">
+      <div class="document-icon">PDF</div>
+      <div class="document-info">
+        <small>TÀI LIỆU ÔN TẬP</small>
+        <h2 id="documentTitle">Quản trị học – Chương 1</h2>
+        <p>25 câu trắc nghiệm • Tài liệu PDF đã tải lên GitHub</p>
+      </div>
+      <a class="gold document-link" href="TMU%20-%20Onschool.pdf" target="_blank" rel="noopener">Mở tài liệu →</a>
+    </section>
+
+    <section class="workspace glass" id="workspace">
+      <div class="workspace-head">
+        <div><small id="courseEyebrow">KHU VỰC LUYỆN TẬP</small><h2 id="workspaceTitle">Chọn một môn học</h2></div>
+        <button class="outline" id="backBtn">← Danh sách môn</button>
+      </div>
+      <div id="chapterArea" class="chapter-grid"></div>
+      <div id="quizArea" hidden>
+        <div class="quiz-top"><span id="quizChapter"></span><span id="quizCount"></span></div>
+        <div class="progress-track"><div id="progressBar"></div></div>
+        <h3 id="questionText"></h3>
+        <div id="answerList" class="answers"></div>
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+        <div class="quiz-actions"><button id="nextBtn" class="gold" disabled>Câu tiếp theo →</button><button id="quitBtn" class="outline">Thoát bài</button></div>
+      </div>
+      <div id="resultArea" hidden class="result">
+        <div class="result-icon">✦</div><h2>Hoàn thành bài luyện tập!</h2>
+        <p id="scoreText"></p><p id="resultDetail"></p>
+        <button id="retryBtn" class="gold">Làm lại chương này</button>
+        <button id="chaptersBtn" class="outline">Chọn chương khác</button>
+      </div>
+    </section>
+
+    <section class="stats glass">
+      <div><small>ĐÃ TRẢ LỜI</small><strong id="totalAnswered">0</strong><span>câu hỏi</span></div>
+      <div><small>SỐ CÂU ĐÚNG</small><strong id="totalCorrect">0</strong><span>câu hỏi</span></div>
+      <div><small>TỶ LỆ CHÍNH XÁC</small><strong id="accuracy">0%</strong><span>tổng quan</span></div>
+    </section>
+    <p class="disclaimer">Dữ liệu câu hỏi hiện là ví dụ minh họa để bạn thử website. Hãy thay bằng nội dung ôn tập chính thức của lớp bạn.</p>
+  </main>
+  <footer>✦ HỌC MỖI NGÀY • TIẾN BỘ MỖI NGÀY ✦</footer>
+  <script src="script.js"></script>
+</body>
+</html>
